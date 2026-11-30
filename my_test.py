@@ -19,3 +19,10 @@ def test_non_integer_in_list():
 
 def test_empty_list():
     ### YOUR CODE HERE ###
+
+
+
+- return an error when a list without any even numbers, such as `[1, 3, 5]`, are passed into the function
+- return an error when when non-list objects, such as `'apple'`, are passed into the function
+- return an error when lists with non-integer values, such as `[1, 3, 'apple']` are passed into the function
+- return an error if an empty list is passed into the function
