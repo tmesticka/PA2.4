@@ -12,17 +12,14 @@ def test_no_even_numbers():
 
 # complete the following test methods
 def test_not_a_list():
-    ### YOUR CODE HERE ###
+    with pytest.raises(TypeError, match="not a list"):
+        max_even_squared("apple")
 
 def test_non_integer_in_list():
-    ### YOUR CODE HERE ###
+    with pytest.raises(TypeError, match="only integers are allowed"):
+        max_even_squared([1, 3, "apple"])
 
 def test_empty_list():
-    ### YOUR CODE HERE ###
+    with pytest.raises(ValueError, match="no even numbers found"):
+        max_even_squared([])
 
-
-
-- return an error when a list without any even numbers, such as `[1, 3, 5]`, are passed into the function
-- return an error when when non-list objects, such as `'apple'`, are passed into the function
-- return an error when lists with non-integer values, such as `[1, 3, 'apple']` are passed into the function
-- return an error if an empty list is passed into the function
