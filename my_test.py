@@ -1,3 +1,4 @@
+import pytest
 from max_even_squared import max_even_squared   #import the function to be tested
 
 def test_regular_case():                                
